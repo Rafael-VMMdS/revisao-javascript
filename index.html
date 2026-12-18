@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Estude JavaScript para a recuperação de Desenvolvimento Front-End.">
+<title>JS Lab | Recuperação Front-End</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Ir para o conteúdo</a>
+<header class="top"><div class="brand"><span class="logo">JS</span><div><strong>JS Lab</strong><small>Recuperação Front-End</small></div></div><button id="theme" class="ghost" type="button" aria-label="Alternar tema">Tema claro</button></header>
+<div class="layout">
+<aside class="side"><div class="side-heading">Seu percurso <span id="progressText">0/8</span></div><div class="progress"><div id="progressBar"></div></div><nav id="nav" aria-label="Módulos"></nav><button class="exam-btn" id="examNav">Simulado final <span>32 questões</span></button><a class="download" href="resumo-javascript.pdf" download>Baixar resumo em PDF</a><p class="attribution">COTEMIG · 3ª etapa 2026<br>Roteiro do professor Paulo Henrique (Susu)</p></aside>
+<main id="main" tabindex="-1">
+<section id="home" class="view">
+<div class="hero"><div><p class="eyebrow">ESTUDOS AUTÔNOMOS · 2026</p><h1>Domine JavaScript,<br><em>uma etapa de cada vez.</em></h1><p>Revise a matéria da recuperação, pratique com código de verdade e descubra o que ainda precisa estudar.</p><button class="primary" id="start">Começar revisão</button></div><div class="hero-code" aria-hidden="true"><div class="window-dots"><i></i><i></i><i></i><span>revisao.js</span></div><pre><span class="purple">const</span> meta = <span class="green">'aprovação'</span>;
+
+<span class="purple">while</span> (!dominei) {
+  estudar();
+  praticar();
+}
+
+<span class="blue">console</span>.log(<span class="green">'Pronto!'</span>);</pre></div></div>
+<div class="section-head"><h2>Seu plano de estudo</h2><p>Teoria, prática e questões em cada módulo.</p></div><div id="cards" class="cards"></div>
+<div class="bottom-panel"><div><h2>Pronto para testar seus conhecimentos?</h2><p>Faça as 32 questões sem consultar o material e revise os erros ao final.</p></div><button class="secondary" id="startExam">Iniciar simulado</button></div>
+</section>
+<section id="lesson" class="view" hidden></section>
+<section id="exam" class="view" hidden></section>
+<footer>Material de revisão independente, elaborado a partir do roteiro fornecido. Não é uma prova oficial.</footer>
+</main></div>
+<dialog id="demoModal" aria-labelledby="modalTitle"><div class="modal-box"><h2 id="modalTitle">Modal aberta!</h2><p>Esta janela é um exemplo real de interação com JavaScript. Feche-a pelo botão ou pressione Esc.</p><button class="primary" id="closeModal">Fechar modal</button></div></dialog>
+<script src="app.js" defer></script>
+</body></html>
